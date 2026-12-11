@@ -14,7 +14,7 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [Linke
 
 | Proyecto | Qué es | Demo |
 | --- | --- | --- |
-| [lucare](https://github.com/Scorpwik/lucare) | Super app PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | — |
+| [lucare](https://github.com/Scorpwik/lucare) | Super app PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | [En vivo](https://lucare.vercel.app) (requiere login) |
 | [internship-finder](https://github.com/Scorpwik/internship-finder) | Buscador de pasantías con globo 3D y mapas: cruza perfiles con empresas, ofertas, vivienda y trámites. Next.js y TypeScript. | [En vivo](https://internship-finder-woad.vercel.app) |
 | [interact-2-hack](https://github.com/Scorpwik/interact-2-hack) | Herramienta de staff para el hackathon Interact2Hack: tareas por turno y tablero de cumplimiento. Proyecto en equipo con Next.js y Supabase. | [En vivo](https://interact-2-hack.vercel.app) (requiere login) |
 | [tienda-ferreteria-lozada](https://github.com/Scorpwik/tienda-ferreteria-lozada) | Tienda web de Ferretería Lozada (Chillogallo) con catálogo, cotización en PDF y WhatsApp. TypeScript, desplegada en Vercel. | [En vivo](https://pagina-web-ferreteria-lozada.vercel.app) |
