@@ -1,6 +1,6 @@
 # Hola, soy Joshua Lozada
 
-Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco de Quito (USFQ). Construyo sitios, aplicaciones y videojuegos que se puedan usar de verdad: desde una tienda de barrio hasta una cartelera personal o un tracker de entrenamientos.
+Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco de Quito (USFQ). Construyo sitios, aplicaciones y videojuegos que se puedan usar de verdad: desde una tienda de barrio hasta una super app de salud o un buscador de pasantías con globo 3D.
 
 Estoy abierto a pasantías y a proyectos freelance.
 
@@ -14,12 +14,12 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [Linke
 
 | Proyecto | Qué es | Demo |
 | --- | --- | --- |
+| [lucare](https://github.com/Scorpwik/lucare) | Super app PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | — |
+| [internship-finder](https://github.com/Scorpwik/internship-finder) | Buscador de pasantías con globo 3D y mapas: cruza perfiles con empresas, ofertas, vivienda y trámites. Next.js y TypeScript. | [En vivo](https://internship-finder-woad.vercel.app) |
+| [interact-2-hack](https://github.com/Scorpwik/interact-2-hack) | Herramienta de staff para el hackathon Interact2Hack: tareas por turno y tablero de cumplimiento. Proyecto en equipo con Next.js y Supabase. | [En vivo](https://interact-2-hack.vercel.app) (requiere login) |
 | [tienda-ferreteria-lozada](https://github.com/Scorpwik/tienda-ferreteria-lozada) | Tienda web de Ferretería Lozada (Chillogallo) con catálogo, cotización en PDF y WhatsApp. TypeScript, desplegada en Vercel. | [En vivo](https://pagina-web-ferreteria-lozada.vercel.app) |
 | [cartelera-de-peliculas](https://github.com/Scorpwik/cartelera-de-peliculas) | Cartelera personal de películas y series con TMDB, autenticación y listas en Supabase. TypeScript. | [En vivo](https://scorpwik.github.io/cartelera-de-peliculas/) |
-| [asistencia-baloncesto](https://github.com/Scorpwik/asistencia-baloncesto) | App para registrar asistencia de baloncesto por paralelos, sincronizada con Google Sheets. JavaScript. | [En vivo](https://scorpwik.github.io/asistencia-baloncesto/) |
-| [tienda-camera-pro](https://github.com/Scorpwik/tienda-camera-pro) | Tienda CAMERA PRO de equipo fotográfico, con backend Medusa y storefront en Next.js. | — |
 | [tracker-de-gimnasio](https://github.com/Scorpwik/tracker-de-gimnasio) | PWA para rutinas, series, métricas y fotos de progreso, con Firebase opcional. JavaScript. | [En vivo](https://scorpwik.github.io/tracker-de-gimnasio/) |
-| [uso-de-pantallas](https://github.com/Scorpwik/uso-de-pantallas) | Sitio académico de una página sobre el uso de pantallas, hecho con Astro y Decap CMS. | [En vivo](https://uso-de-pantallas.vercel.app) |
 
 ## Tecnologías
 
