@@ -6,11 +6,11 @@ Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco
 
 **In English:** Interactive Media Design student at USFQ (Ecuador) building web apps with Next.js, TypeScript, Tailwind, Supabase and Vercel. Available for internships from May 16 to August 16, 2027, and for freelance projects.
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://scorpwik.github.io/portafolio-web-v1/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-lozada-95817a232)
+[![Portafolio](https://img.shields.io/badge/Portafolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://scorpwik.github.io/portafolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-lozada-zurita/)
 [![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:jlozada@estud.usfq.edu.ec)
 
-Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [LinkedIn](https://www.linkedin.com/in/joshua-lozada-95817a232) · [Correo](mailto:jlozada@estud.usfq.edu.ec)
+Ecuador · [Portafolio](https://scorpwik.github.io/portafolio/) · [LinkedIn](https://www.linkedin.com/in/joshua-lozada-zurita/) · [Correo](mailto:jlozada@estud.usfq.edu.ec)
 
 ## Proyectos destacados
 
