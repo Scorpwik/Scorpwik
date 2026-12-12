@@ -1,10 +1,10 @@
 # Hola, soy Joshua Lozada
 
-Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco de Quito (USFQ). Construyo sitios, aplicaciones y videojuegos que se puedan usar de verdad: desde una tienda de barrio hasta una super app de salud o un buscador de pasantías con globo 3D.
+Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco de Quito (USFQ). Construyo y publico aplicaciones web con Next.js, TypeScript, Tailwind, Supabase y Vercel: desde una tienda de barrio hasta una super app de salud o un buscador de pasantías con globo 3D. También hago fotografía y diseño.
 
-Estoy abierto a pasantías y a proyectos freelance.
+**Disponibilidad:** prácticas del 16 de mayo al 16 de agosto de 2027, y proyectos freelance.
 
-**In English:** Interactive Media Design student at USFQ (Ecuador) building web apps with Next.js, TypeScript, Tailwind, Supabase and Vercel. Open to internships and freelance projects.
+**In English:** Interactive Media Design student at USFQ (Ecuador) building web apps with Next.js, TypeScript, Tailwind, Supabase and Vercel. Available for internships from May 16 to August 16, 2027, and for freelance projects.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://scorpwik.github.io/portafolio-web-v1/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-lozada-95817a232)
@@ -16,12 +16,21 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [Linke
 
 | Proyecto | Qué es | Demo |
 | --- | --- | --- |
-| [lucare](https://github.com/Scorpwik/lucare) | Super app PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | [En vivo](https://lucare.vercel.app) (requiere login) |
+| [lucare](https://github.com/Scorpwik/lucare) | PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | [En vivo](https://lucare.vercel.app) (requiere login) |
 | [internship-finder](https://github.com/Scorpwik/internship-finder) | Buscador de pasantías con globo 3D y mapas: cruza perfiles con empresas, ofertas, vivienda y trámites. Next.js y TypeScript. | [En vivo](https://internship-finder-woad.vercel.app) |
 | [interact-2-hack](https://github.com/Scorpwik/interact-2-hack) | Herramienta de staff para el hackathon Interact2Hack: tareas por turno y tablero de cumplimiento. Proyecto en equipo con Next.js y Supabase. | [En vivo](https://interact-2-hack.vercel.app) (requiere login) |
-| [tienda-ferreteria-lozada](https://github.com/Scorpwik/tienda-ferreteria-lozada) | Tienda web de Ferretería Lozada (Chillogallo) con catálogo, cotización en PDF y WhatsApp. TypeScript, desplegada en Vercel. | [En vivo](https://pagina-web-ferreteria-lozada.vercel.app) |
+| [tienda-ferreteria-lozada](https://github.com/Scorpwik/tienda-ferreteria-lozada) | Tienda web de Ferretería Lozada (Chillogallo) con catálogo, cotización en PDF y pedido por WhatsApp. TypeScript, desplegada en Vercel. | [En vivo](https://pagina-web-ferreteria-lozada.vercel.app) |
 | [cartelera-de-peliculas](https://github.com/Scorpwik/cartelera-de-peliculas) | Cartelera personal de películas y series con TMDB, autenticación y listas en Supabase. TypeScript. | [En vivo](https://scorpwik.github.io/cartelera-de-peliculas/) |
 | [tracker-de-gimnasio](https://github.com/Scorpwik/tracker-de-gimnasio) | PWA para rutinas, series, métricas y fotos de progreso, con Firebase opcional. JavaScript. | [En vivo](https://scorpwik.github.io/tracker-de-gimnasio/) |
+
+## Experiencia
+
+- **Fotógrafo freelance**, desde 2021.
+- **Pasante del Departamento de Sistemas**, Importador Ferretero Trujillo.
+- **Líder de jóvenes** en mi iglesia.
+- **Staff de eventos** de mi carrera y de un hackathon.
+
+**Logros:** lista de honor y beca en la USFQ · GPA 3,70/4 · inglés 6 de 6 niveles en la USFQ.
 
 ## Tecnologías
 
@@ -31,7 +40,7 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [Linke
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 
 **Backend y datos**
 
@@ -40,6 +49,10 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [Linke
 **Herramientas**
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Diseño y audiovisual**
+
+![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&logoColor=31A8FF) ![Illustrator](https://img.shields.io/badge/Illustrator-330000?style=for-the-badge&logoColor=FF9A00) ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-00005B?style=for-the-badge&logoColor=9999FF) ![After Effects](https://img.shields.io/badge/After_Effects-00005B?style=for-the-badge&logoColor=9999FF) ![Lightroom](https://img.shields.io/badge/Lightroom-001E36?style=for-the-badge&logoColor=31A8FF) ![Unity VR/MR/AR](https://img.shields.io/badge/Unity_VR%2FMR%2FAR-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 ## Sobre mí
 
