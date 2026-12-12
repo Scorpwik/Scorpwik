@@ -8,9 +8,9 @@ Estudiante de **Diseño de Medios Interactivos** en la Universidad San Francisco
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://scorpwik.github.io/portafolio-web-v1/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshua-lozada-95817a232)
-[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:joshua-lozada@hotmail.com)
+[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:jlozada@estud.usfq.edu.ec)
 
-Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [LinkedIn](https://www.linkedin.com/in/joshua-lozada-95817a232) · [Correo](mailto:joshua-lozada@hotmail.com)
+Ecuador · [Portafolio](https://scorpwik.github.io/portafolio-web-v1/) · [LinkedIn](https://www.linkedin.com/in/joshua-lozada-95817a232) · [Correo](mailto:jlozada@estud.usfq.edu.ec)
 
 ## Proyectos destacados
 
