@@ -27,7 +27,6 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio/) · [LinkedIn](ht
 
 - **Fotógrafo freelance**, desde 2021.
 - **Pasante del Departamento de Sistemas**, Importador Ferretero Trujillo.
-- **Líder de jóvenes** en mi iglesia.
 - **Staff de eventos** de mi carrera y de un hackathon.
 
 **Logros:** lista de honor y beca en la USFQ · GPA 3,70/4 · inglés 6 de 6 niveles en la USFQ.
