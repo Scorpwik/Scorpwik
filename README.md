@@ -16,9 +16,9 @@ Ecuador · [Portafolio](https://scorpwik.github.io/portafolio/) · [LinkedIn](ht
 
 | Proyecto | Qué es | Demo |
 | --- | --- | --- |
-| [lucare](https://github.com/Scorpwik/lucare) | PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | [En vivo](https://lucare.vercel.app) (requiere login) |
+| [lucare](https://github.com/Scorpwik/lucare) | PWA de salud y organización personal: gimnasio, sueño, hábitos, medicamentos y ánimo. Next.js, TypeScript, Tailwind, shadcn/ui y Supabase. | [En vivo](https://lucare.vercel.app) · [cuenta de prueba](https://github.com/Scorpwik/lucare#probar-la-demo) |
 | [internship-finder](https://github.com/Scorpwik/internship-finder) | Buscador de pasantías con globo 3D y mapas: cruza perfiles con empresas, ofertas, vivienda y trámites. Next.js y TypeScript. | [En vivo](https://internship-finder-woad.vercel.app) |
-| [interact-2-hack](https://github.com/Scorpwik/interact-2-hack) | Herramienta de staff para el hackathon Interact2Hack: tareas por turno y tablero de cumplimiento. Proyecto en equipo con Next.js y Supabase. | [En vivo](https://interact-2-hack.vercel.app) (requiere login) |
+| [interact-2-hack](https://github.com/Scorpwik/interact-2-hack) | Herramienta de staff para el hackathon Interact2Hack: tareas por turno y tablero de cumplimiento. Proyecto en equipo con Next.js y Supabase. | [En vivo](https://interact-2-hack.vercel.app) · [cuentas de prueba](https://github.com/Scorpwik/interact-2-hack#probar-la-demo) |
 | [tienda-ferreteria-lozada](https://github.com/Scorpwik/tienda-ferreteria-lozada) | Tienda web de Ferretería Lozada (Chillogallo) con catálogo, cotización en PDF y pedido por WhatsApp. TypeScript, desplegada en Vercel. | [En vivo](https://pagina-web-ferreteria-lozada.vercel.app) |
 | [cartelera-de-peliculas](https://github.com/Scorpwik/cartelera-de-peliculas) | Cartelera personal de películas y series con TMDB, autenticación y listas en Supabase. TypeScript. | [En vivo](https://scorpwik.github.io/cartelera-de-peliculas/) |
 | [tracker-de-gimnasio](https://github.com/Scorpwik/tracker-de-gimnasio) | PWA para rutinas, series, métricas y fotos de progreso, con Firebase opcional. JavaScript. | [En vivo](https://scorpwik.github.io/tracker-de-gimnasio/) |
